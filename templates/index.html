@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for("static", filename="style.css")}}">
+</head>
+<body>
+ 
+    
+    <form action="/add" method="post">
+        <h2>Registration Form</h2>
+        
+        <!-- Username -->
+        <label>Username:</label><br>
+        <input type="text" name="username" placeholder="Enter username" required><br><br>
+
+        <!-- Password -->
+        <label>Password:</label><br>
+        <input type="password" name="password" placeholder="Enter password" required><br><br>
+
+        <!-- Confirm Password -->
+        <label>Confirm Password:</label><br>
+        <input type="password" name="confirm_password" placeholder="Confirm password" required><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Register" id="submit">
+
+        <!-- <p>if already have an account? <a href="./login.html">login</a></p> -->
+
+    </form>
+
+</body>
+</html>

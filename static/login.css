@@ -1,0 +1,37 @@
+body{
+    background-color: rgb(229, 117, 117);
+}
+form{
+    background-color: rgb(158, 155, 164);
+    width: fit-content;
+    padding: 70px;
+    margin: auto;
+    margin-top: 100px;
+    border-radius: 20px;
+}
+form input{
+    width: 200px;
+    height: 20px;
+    padding: 5px;
+}
+form label{
+   font-size: x-large;
+}
+
+#login{
+    margin-top: 20px;
+    padding: 10px;
+    padding-bottom: 30px;
+    border-radius: 5px;
+    background-color: rgb(12, 63, 248);
+    color: white;
+    font-size: 20px;
+    border: 0px;
+}
+
+h2{
+    padding-left: 50px;
+    padding-bottom: 20px;
+    font-size:30px;
+    color: rgb(24, 27, 23);
+}
